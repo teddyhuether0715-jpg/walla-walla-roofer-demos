@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Rusted Roof | Roofing in Walla Walla, WA</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; background: #fafafa; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    header { background: #2d3436; color: white; padding: 1.2rem 0; }
+    header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .logo { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.5px; }
+    .logo span { color: #e17055; }
+    nav a { color: #dfe6e9; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+    nav a:hover { color: #e17055; }
+    .hero { background: linear-gradient(135deg, #2d3436 0%, #636e72 100%); color: white; padding: 4.5rem 0; text-align: center; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.15rem; max-width: 580px; margin: 0 auto 2rem; opacity: 0.9; }
+    .btn { display: inline-block; background: #e17055; color: white; padding: 0.95rem 2.1rem; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 1.1rem; transition: all 0.15s; }
+    .btn:hover { background: #d63031; transform: translateY(-2px); }
+    .section { padding: 3.5rem 0; }
+    .section h2 { text-align: center; font-size: 1.9rem; margin-bottom: 2rem; color: #2d3436; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .card { background: white; border-radius: 10px; padding: 1.8rem; box-shadow: 0 4px 14px rgba(0,0,0,0.07); border-top: 4px solid #e17055; }
+    .card h3 { color: #2d3436; margin-bottom: 0.6rem; }
+    .reviews { background: #f1f2f6; }
+    .review { background: white; padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    .stars { color: #e17055; letter-spacing: 2px; margin-bottom: 0.4rem; }
+    .contact-box { background: white; max-width: 480px; margin: 0 auto; padding: 2.2rem; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); text-align: center; }
+    .contact-box p { margin: 0.5rem 0; }
+    footer { background: #2d3436; color: #b2bec3; text-align: center; padding: 1.5rem; font-size: 0.9rem; }
+    .demo-banner { background: #fff3cd; color: #856404; text-align: center; padding: 0.6rem; font-size: 0.9rem; border-bottom: 1px solid #ffeeba; }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.9rem; }
+      nav a { margin-left: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">DEMO WEBSITE — Created for outreach purposes. Not the official site of this business.</div>
+  
+  <header>
+    <div class="container">
+      <div class="logo">The <span>Rusted Roof</span></div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Reliable Roofing for the Walla Walla Valley</h1>
+      <p>Local craftsmanship focused on lasting protection for your home. Quality materials and careful workmanship.</p>
+      <a href="#contact" class="btn">Get an Estimate</a>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <h2>What We Offer</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Roof Repair</h3>
+          <p>Fast, reliable fixes for leaks, damaged shingles, and storm-related issues.</p>
+        </div>
+        <div class="card">
+          <h3>Roof Replacement</h3>
+          <p>Complete re-roofs with materials suited to the local climate and your budget.</p>
+        </div>
+        <div class="card">
+          <h3>Shingle & Metal Work</h3>
+          <p>Experience with common residential roofing systems used throughout the area.</p>
+        </div>
+        <div class="card">
+          <h3>Gutter Services</h3>
+          <p>Installation and repair to keep water moving away from your foundation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <h2>Customer Feedback</h2>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Showed up on time, cleaned up thoroughly, and the new roof looks great. Very happy with the results.”</p>
+        <small>— Homeowner near Walla Walla</small>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Fair price and solid communication throughout the project. Would use again.”</p>
+        <small>— Local customer</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2>Request Your Free Estimate</h2>
+      <div class="contact-box">
+        <p><strong>The Rusted Roof LLC</strong></p>
+        <p>1648 Stateline Rd<br>Walla Walla, WA 99362</p>
+        <p>📞 <strong>(509) 540-3839</strong></p>
+        <p>📧 w2rustedroof@gmail.com</p>
+        <br>
+        <a href="tel:5095403839" class="btn">Call for Estimate</a>
+        <p style="margin-top: 1.2rem; font-size: 0.9rem; color: #666;">Licensed in Washington</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 The Rusted Roof LLC — Walla Walla, WA</p>
+      <p style="margin-top: 0.4rem; font-size: 0.8rem;">This is a demonstration website created for marketing outreach. It is not affiliated with or endorsed by the business.</p>
+    </div>
+  </footer>
+</body>
+</html>
